@@ -1,0 +1,46 @@
+
+/* Grid template coloumn can define width */
+/* Grid template row can define height */
+
+.container3{
+    /* align-items: center; */
+    /* text-align: center; */
+    margin: 0% 0% 0% 0% ;
+    width: 100%;
+    /* height: 110vh; */
+    background-image: url(container3.png);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    
+    
+}
+
+  .text{
+    font-size: 20px;
+    font-family: sans-serif;
+    font-style: italic;
+    text-size-adjust: 100%;
+    text-wrap: wrap;
+    font-weight: 800;
+    /* top, , ,left  */
+    padding: 30px 100px 0 130px;
+  }
+  .states{
+    display: flex;
+    justify-content: space-evenly;
+  }
+  .AP , .TS{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+    font-family:Arial, Helvetica, sans-serif;
+  }
+@media only screen and (max-width:1080px) {
+    .states{
+        flex-direction: column;
+    }
+}

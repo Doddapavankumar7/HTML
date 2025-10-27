@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="new1.css">
+</head>
+<body>
+  <div class="container" >
+    <nav>
+      <ul class="sidebar">
+        <li>
+          <div class="left">
+            <a onclick="closeSlidebar()"  href="#"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="0 -960 960 960" width="60%" fill="#e8eaed"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a>
+            <img src="delivery.png" alt="Delivery Icon">
+          </div>
+        </li>
+        <li><a href="#container">HOME</a></li>
+        <li><a href="#container2">ABOUT</a></li>
+        <li><a href="#container3">SERVICES</a></li>
+        <li><a href="#container4">PERSON</a></li>
+        <li><a href="#" class="call-us">CALL US!</a></li>
+      </ul>
+    
+    
+        <ul>
+          <li>
+            <div class="left">
+              <img src="delivery.png" alt="Delivery Icon">
+              <h1 class="hideOnMobile">MAHEBOOB TRANSPORT</h1>
+            </div>
+          </li>
+          <li class="hideOnMobile"><a href="#">HOME</a></li>
+          <li class="hideOnMobile" ><a href="#">ABOUT</a></li>
+          <li class="hideOnMobile"><a href="#">SERVICES</a></li>
+          <li class="hideOnMobile"><a href="#">PERSON</a></li>
+          <li class="hideOnMobile"><a href="#" class="call-us">CALL US!</a></li>
+          <li class="menu-Button" onclick="showslidebar()"  ><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="0 -960 960 960" width="60%" fill="#e8eaed"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+    </nav>
+    
+     <div class="content">
+        <h2>Safe and Reliable Transportation Services</h2>
+        <p>~Your goods safety is our safety</p>
+        <a href="#" class="button">CONTACT US!</a>
+      </div>
+    </div>
+    <div class="container2">
+      <h1>ABOUT</h1>
+      <h2>Our company has been servising India for 20years <br> Providing the highest safest goods to the destination point and most professional services</h2>
+      <div class="boxes">
+        <div class="row1">
+          <div class="box1">
+            <h2>NO Work No stress</h2>
+            <p>our teamate are ready to help you....</p> <br>
+          </div> 
+          <div class="box2" >
+            <h2>Open body trucks.....</h2>
+          </div>
+        </div>
+        
+        <div class="row2">
+          <div class="box3">
+            <h2>Available....based on your requirement</h2>
+            <p>Competitive and fair pricing for our highest quality work. We'll deliver it on time, on budget and guaranteed to last.</p>
+          </div>
+          <div class="box4">
+            <h2>Maintenance & safe goods</h2>
+            <p>We take the "pain" out of your goods! Avail of our Truck to keep your goods and office in tip-top condition.</p>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="container3" >
+      <div class="text">
+        <h1>SERVICES IN THIS STATES ARE FREELY AVAILABLE</h1>
+        <p>i.e NO FASTTAG CHARGES ,NO LOADING CHARGES,NO UNLOADING CHARGES.......</p>
+      </div>
+      <div class="states">
+        <div class="AP">
+          <img src="apimage.png" alt="">
+          <p>ANDHRA PRADESH</p>
+        </div>
+        <div class="TS">
+          <img src="ts.png" alt="">
+        <P>TELANGANA</P>
+        </div>
+      </div>
+    </div>
+    <div class="container4" id="container4">
+      <h1>FOUNDER OF MAHEBOOB TRANSPORT</h1>
+      <P>~SK MAHEBOOB</P>
+      <img src="founder.png" alt="">
+    </div>
+    <div class="container5">
+      <div class="lasttext">
+        <h1>Get Contact with us.</h1>
+        <h3>Excellence never stops.​</h3>
+      </div>
+      <div class="container5A">
+        <div class="set3">
+          <input type="text" placeholder="Name">
+          <input type="text" placeholder="Email">
+          <textarea name="Message" cols="30" rows="10" placeholder="Message"></textarea>
+          <button type="submit">SUBMIT</button>
+        </div>
+      <div class="map">
+
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d974589.0054744919!2d78.408046!3d17.412349!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb99daeaebd2c7%3A0xae93b78392bafbc2!2sHyderabad%2C%20Telangana%2C%20India!5e0!3m2!1sen!2sus!4v1718903970205!5m2!1sen!2sus" width="450" height="260" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="details">
+        <p>📍HYDERABAD</p>
+        <p>🕛24/7 HOURS</p>
+        <p>☎️8688007221</p>
+        <p>sintiyaz76@gmail.com</p>
+      </div>
+      </div>
+  </div>
+
+  <footer>
+    <p>Home</p>
+    <p>Terms & Condition</p>
+    <p>Terms & Condition</p>
+    <p>Hyperlink Policy</p>
+    <p>Disclaimer</p>
+    <p>Feedback</p>
+    <p>Contact Us</p>
+  </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+
+    <script src="test1.js"></script>
+
+    <script>
+      function showslidebar(){
+        const sidebar = document.querySelector('.sidebar')
+        sidebar.style.display = 'flex'
+      }
+      function closeSlidebar(){
+        const closebar = document.querySelector('.sidebar')
+        closebar.style.display = 'none'
+      }
+    </script>
+
+
+
+
+
+</body>
+</html>
